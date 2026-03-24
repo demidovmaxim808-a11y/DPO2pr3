@@ -1,0 +1,175 @@
+# .NET Core build output
+bin/
+obj/
+out/
+build/
+publish/
+
+# Visual Studio / IDE files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache files
+.vs/
+*.cache
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+
+# JetBrains Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+*.sln.iml
+.idea/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+!packages/repositories.config
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og/
+*.trx
+*.TestResults
+
+# Node.js / npm (if any)
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+*.pid
+*.seed
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+*~
+
+# Publishing profiles
+*.pubxml.user
+*.pubxml.user.*
+PublishProfiles/
+
+# Backup files
+*.bak
+*.backup
+
+# Code coverage
+*.coverage
+*.coveragexml
+*.coveragexml
+*.coverage
+*.trx
+*.TestResults
+
+# Docker
+docker-compose*.override.yml
+.dockerignore
+
+# Web publish profiles
+*.pp
+*.pubxml.user
+
+# Visual Studio Code
+.history/
+*.vsix
+*.code-workspace
+
+# Database files
+*.mdf
+*.ldf
+*.sdf
+*.db
+
+# Secret files
+appsettings.Development.json
+appsettings.Production.json
+secrets.json
+*secrets*.json
+
+# Certificate files
+*.pfx
+*.p12
+*.crt
+*.key
+
+# Local configuration
+launchSettings.json
+Properties/launchSettings.json
+!Properties/launchSettings.example.json
+
+# Azure Functions
+local.settings.json
+
+# Benchmark results
+BenchmarkDotNet.Artifacts/
+
+# Python (if any)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+
+# User-specific files
+*.csproj.user
+*.vbproj.user
+*.fsproj.user
